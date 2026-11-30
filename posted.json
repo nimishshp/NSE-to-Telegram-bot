@@ -854,7 +854,14 @@
 "management|https://nsearchives.nseindia.com/corporate/ESTER_30112026131608_ResignationofCEO.pdf",
 "order|https://nsearchives.nseindia.com/corporate/OMINFRAL_30112026141408_LOA_merged.pdf",
 "order|https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_17412_WebXMLFile_20261130_141456496.xml",
-"deal|https://nsearchives.nseindia.com/corporate/SHIL_30112026142931_BMOutcome_HHIL_Scheme.pdf"
+"deal|https://nsearchives.nseindia.com/corporate/SHIL_30112026142931_BMOutcome_HHIL_Scheme.pdf",
+"order|https://nsearchives.nseindia.com/corporate/ZAGGLE_30112026145857_ICICI_draft_Intimation.pdf",
+"deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_21270_WebXMLFile_20261130_150608234.xml",
+"deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_1852_WebXMLFile_20261130_151056729.xml",
+"fundraise|https://nsearchives.nseindia.com/corporate/SIMPLEXINF_30112026151425_Intimation_Stock_Exchange.pdf",
+"order|https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_22583_WebXMLFile_20261130_155229581.xml",
+"fundraise|https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_26417_WebXMLFile_20261130_155655945.xml",
+"rating|https://nsearchives.nseindia.com/corporate/PAVNA_30112026160102_RationalCreditRatingDisclosure30112026sd.pdf"
 ],
 "kinds": [
 "board",
