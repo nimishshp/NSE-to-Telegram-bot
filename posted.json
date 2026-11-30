@@ -871,7 +871,18 @@
 "order|https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_296_WebXMLFile_20261130_163725976.xml",
 "order|https://nsearchives.nseindia.com/corporate/xbrl/ANN_AGREEMENT_927_WebXMLFile_20261130_163759034.xml",
 "order|https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_1722_WebXMLFile_20261130_164808111.xml",
-"deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_13340_WebXMLFile_20261130_165513064.xml"
+"deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_13340_WebXMLFile_20261130_165513064.xml",
+"order|https://nsearchives.nseindia.com/corporate/NCC_30112026172535_Reg_30_30Nov2026.pdf",
+"order|https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_917_WebXMLFile_20261130_172743895.xml",
+"fundraise|https://nsearchives.nseindia.com/corporate/ltfinance_30112026173054_NSEBSEINTIMATION.pdf",
+"management|https://nsearchives.nseindia.com/corporate/9072530155_30112026172911_Intimation_AuditorPMPL_Sd.pdf",
+"deal|https://nsearchives.nseindia.com/corporate/ARVINDFASN_30112026172913_Completion_Of_Acquisition_30112026.pdf",
+"fundraise|https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_5123_WebXMLFile_20261130_173536109.xml",
+"expansion|https://nsearchives.nseindia.com/corporate/JAINMETAL_30112026173632_NSEBSEPCBusbar.pdf",
+"order|https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_269_WebXMLFile_20261130_174442081.xml",
+"order|https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_21450_WebXMLFile_20261130_174636229.xml",
+"deal|https://nsearchives.nseindia.com/corporate/KANSAINER_30112026175537_SEintimation-SchemeofAmalgamation_signed_1__1_.pdf",
+"fundraise|https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_19106_WebXMLFile_20261130_180834585.xml"
 ],
 "kinds": [
 "board",
