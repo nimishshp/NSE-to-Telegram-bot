@@ -915,7 +915,15 @@
 "deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_2421_WebXMLFile_20261130_221249272.xml",
 "deal|https://nsearchives.nseindia.com/corporate/SAPPHIRE_30112026221417_SapphireSEDisclosure30112026.pdf",
 "fundraise|https://nsearchives.nseindia.com/corporate/PCJEWELLER_30112026222353_QIPCommitteeOutcome.pdf",
-"board|https://nsearchives.nseindia.com/corporate/INDIGOPNTS_01122026070748_BM_Intimation_SD.pdf"
+"board|https://nsearchives.nseindia.com/corporate/INDIGOPNTS_01122026070748_BM_Intimation_SD.pdf",
+"deal|https://nsearchives.nseindia.com/corporate/DABURA_01122026094837_Scan.pdf",
+"fundraise|https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_15745_WebXMLFile_20261201_095940841.xml",
+"deal|https://nsearchives.nseindia.com/corporate/UPL_01122026100110_Hytech_Closing_Intimation.pdf",
+"fundraise|https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_19532_WebXMLFile_20261201_100504566.xml",
+"fundraise|https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_15745_WebXMLFile_20261201_100746714.xml",
+"deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_2170_WebXMLFile_20261201_103018596.xml",
+"order|https://nsearchives.nseindia.com/corporate/PAM_01122026104052_PressRelease01122026.pdf",
+"deal|https://nsearchives.nseindia.com/corporate/TEAMLEASE_01122026104707_TeamLeasePressReleaseonDivestmentofStakeinEdTech.pdf"
 ],
 "kinds": [
 "board",
