@@ -1105,7 +1105,9 @@
 "fundraise|https://nsearchives.nseindia.com/corporate/KPIGLOBAL_02122026223254_KPI_Outcome_of_the_BM_02122026_signed.pdf",
 "fundraise|https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_22219_WebXMLFile_20261202_224152685.xml",
 "order|https://nsearchives.nseindia.com/corporate/CESC_02122026231430_1.pdf",
-"order|https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_1245_WebXMLFile_20261202_232733531.xml"
+"order|https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_1245_WebXMLFile_20261202_232733531.xml",
+"deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19312_WebXMLFile_20261203_001242334.xml",
+"deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19312_WebXMLFile_20261203_001913428.xml"
 ],
 "kinds": [
 "board",
