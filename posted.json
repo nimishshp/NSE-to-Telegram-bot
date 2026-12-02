@@ -1028,7 +1028,19 @@
 "order|https://nsearchives.nseindia.com/corporate/MANINDS_02122026084810_MIIL_Order_annoucement_Rs1200_cr_02122026.pdf",
 "deal|https://nsearchives.nseindia.com/corporate/STEELXIND_02122026093838_Intimation_of_Press_Release_02122026_final.pdf",
 "order|https://nsearchives.nseindia.com/corporate/MARINE_02122026095139_Signed_Regulation_30_Equinix_Greentech.pdf",
-"expansion|https://nsearchives.nseindia.com/corporate/POWERGRID1_02122026100954_BSENSEDOCO021226v1.pdf"
+"expansion|https://nsearchives.nseindia.com/corporate/POWERGRID1_02122026100954_BSENSEDOCO021226v1.pdf",
+"regulatory|https://nsearchives.nseindia.com/corporate/CONCORD_02122026102323_Intimation_to_Stock_Exchanges_-_EIR_USFDA.pdf",
+"deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_787_WebXMLFile_20261202_104838457.xml",
+"order|https://nsearchives.nseindia.com/corporate/PAM_02122026112330_PressRelease02122026-1.pdf",
+"order|https://nsearchives.nseindia.com/corporate/MANINDS_02122026112451_MIIL_Press_Release_02122026.pdf",
+"red_flag|https://nsearchives.nseindia.com/corporate/DPSCLTD_02122026112927_Intimationof10thCoCMeeting_01122026.pdf",
+"red_flag|https://nsearchives.nseindia.com/corporate/xbrl/CIRP_2743_WebXMLFile_20261202_113112094.xml",
+"deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_2591_WebXMLFile_20261202_113418708.xml",
+"order|https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_897_WebXMLFile_20261202_113715504.xml",
+"expansion|https://nsearchives.nseindia.com/corporate/KABRAEXTRU_02122026114950_Intimation_BESS_Rajasthan.pdf",
+"order|https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_16788_WebXMLFile_20261202_115426307.xml",
+"deal|https://nsearchives.nseindia.com/corporate/SUKHJIT1944_02122026115814_OUTCOME_OF_BOARD_MEETING_02122026.pdf",
+"regulatory|https://nsearchives.nseindia.com/corporate/SENORES_02122026120446_IntimationUSFDA.pdf"
 ],
 "kinds": [
 "board",
