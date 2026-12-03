@@ -1107,7 +1107,11 @@
 "order|https://nsearchives.nseindia.com/corporate/CESC_02122026231430_1.pdf",
 "order|https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_1245_WebXMLFile_20261202_232733531.xml",
 "deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19312_WebXMLFile_20261203_001242334.xml",
-"deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19312_WebXMLFile_20261203_001913428.xml"
+"deal|https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19312_WebXMLFile_20261203_001913428.xml",
+"board|https://nsearchives.nseindia.com/corporate/UPL_03122026084429_Prior_Board_Meeting_Intimation_vf.pdf",
+"order|https://nsearchives.nseindia.com/corporate/CYIENT_03122026072614_Reg30BaggingOfOrdersSigned.pdf",
+"fundraise|https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2170_WebXMLFile_20261203_085952373.xml",
+"fundraise|https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_641_WebXMLFile_20261203_091448141.xml"
 ],
 "kinds": [
 "board",
