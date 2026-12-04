@@ -1191,7 +1191,14 @@
 "regulatory|https://nsearchives.nseindia.com/corporate/INDOCO_04122026104249_IntimationGoaPlantIIsn.pdf",
 "fundraise|https://nsearchives.nseindia.com/corporate/VINYAS_04122026105153_NSE_BM_Outcome_Allotment.pdf",
 "fundraise|https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_22447_WebXMLFile_20261204_105659953.xml",
-"order|https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_3072_WebXMLFile_20261204_113350617.xml"
+"order|https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_3072_WebXMLFile_20261204_113350617.xml",
+"deal|https://nsearchives.nseindia.com/corporate/ZOMATO_04122026120709_signedUpdateonAcquisitionandSale.pdf",
+"order|https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_17575_WebXMLFile_20261204_123857339.xml",
+"order|https://nsearchives.nseindia.com/corporate/DOLATALGO_04122026124036_04-12-2026-Reg_30_Disc-signed.pdf",
+"management|https://nsearchives.nseindia.com/corporate/VESUVIUS_04122026124611_BM_Reg30_04122026_Final.pdf",
+"management|https://nsearchives.nseindia.com/corporate/VESUVIUS_04122026124922_BM_Reg30_04122026_Final.pdf",
+"management|https://nsearchives.nseindia.com/corporate/VESUVIUS_04122026125242_BM_Reg30_04122026_Final.pdf",
+"order|https://nsearchives.nseindia.com/corporate/ALPEXSOLAR_04122026125618_awarding_of_order_from_MSEDCL1.pdf"
 ],
 "kinds": [
 "board",
