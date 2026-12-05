@@ -1283,7 +1283,9 @@
 "order|https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_17575_WebXMLFile_20261205_125803010.xml",
 "order|https://nsearchives.nseindia.in/corporate/DOLATALGO_05122026125929_05-12-26-REg_30_Disc-signed.pdf",
 "deal|https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_234_WebXMLFile_20261205_131120477.xml",
-"red_flag|https://nsearchives.nseindia.in/corporate/DPSCLTD_05122026152812_NewspaperAdvertisementofNoticeof106thAGM05122026.pdf"
+"red_flag|https://nsearchives.nseindia.in/corporate/DPSCLTD_05122026152812_NewspaperAdvertisementofNoticeof106thAGM05122026.pdf",
+"expansion|https://nsearchives.nseindia.in/corporate/JKCEMENT_05122026162515_67_Intdt05122026forSriChakra.pdf",
+"order|https://nsearchives.nseindia.in/corporate/CANTABIL_05122026164309_DisclosureofeventsReg30SEBILODR.pdf"
 ],
 "kinds": [
 "board",
