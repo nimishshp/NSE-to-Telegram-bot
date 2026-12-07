@@ -1306,7 +1306,11 @@
 "deal|https://nsearchives.nseindia.in/corporate/AUROPHARMA_05122026230145_LtrToSEsZambiaIncorporation05122026.pdf",
 "deal|https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2683_WebXMLFile_20261206_093835974.xml",
 "deal|https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_934_WebXMLFile_20261206_094334066.xml",
-"order|https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_2734_WebXMLFile_20261206_163152921.xml"
+"order|https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_2734_WebXMLFile_20261206_163152921.xml",
+"management|https://nsearchives.nseindia.in/corporate/ONGC_07122026100725_chairmancessation07122026.pdf",
+"management|https://nsearchives.nseindia.in/corporate/ONGC_07122026101650_chairmanappointment07122026.pdf",
+"order|https://nsearchives.nseindia.in/corporate/REFEX2002_07122026103641_RIL_order_Pond_Ash_07122026.pdf",
+"management|https://nsearchives.nseindia.in/corporate/JUBLFOOD_07122026110037_SEIntimationCFO.pdf"
 ],
 "kinds": [
 "board",
