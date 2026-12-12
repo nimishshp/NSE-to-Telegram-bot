@@ -1777,7 +1777,11 @@
 "management|https://nsearchives.nseindia.in/corporate/WAAREERTL_12122026122112_Intimation-s.pdf",
 "deal|https://nsearchives.nseindia.in/corporate/CHEMPLASTS_12122026123423_DisclosureToStockExchangesGreen_Energy121226.pdf",
 "order|https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_434_WebXMLFile_20261212_124832387.xml",
-"fundraise|https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1118_WebXMLFile_20261212_125429150.xml"
+"fundraise|https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1118_WebXMLFile_20261212_125429150.xml",
+"board|https://nsearchives.nseindia.com/corporate/C2CAS_12122026130349_BM_INTIMATION_C2C_ADV__.pdf",
+"board|https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_23681_WebXMLFile_20261212_134259898.xml",
+"fundraise|https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_20643_WebXMLFile_20261212_131814298.xml",
+"order|https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_434_WebXMLFile_20261212_134452875.xml"
 ],
 "kinds": [
 "board",
